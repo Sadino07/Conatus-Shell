@@ -1,4 +1,4 @@
-# GoTLS-Shell 
+# Conatus-Shell 
 
 Una herramienta de **Reverse Shell** persistente y cifrada mediante **TLS**, desarrollada íntegramente en **Go**.
 
