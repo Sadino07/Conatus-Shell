@@ -57,13 +57,6 @@ Para Linux:
 GOOS=linux GOARCH=amd64 go build -o agente_linux agent.go
 ```
 
-### 📁 Estructura del Proyecto
-.
-├── listener.go      # Servidor que espera la conexión y envía comandos.
-├── agent.go        # Binario para el objetivo con lógica de reconexión.
-├── cert.pem         # Certificado TLS (Generado con OpenSSL).
-├── key.pem          # Llave privada TLS (Generada con OpenSSL).
-└── README.md        # Documentación del proyecto.
 
 ### ⚠️ Descargo de Responsabilidad
 Este software ha sido creado con fines exclusivamente educativos y de auditoría de seguridad autorizada. El uso de esta herramienta para acceder a sistemas sin permiso explícito es ilegal. El autor no se responsabiliza por el mal uso de este código.
